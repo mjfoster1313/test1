@@ -1,0 +1,157 @@
+&lt;!-- Banner / Header --&gt;
+&lt;p align="center"&gt;
+  &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,100:2563EB&amp;height=220&amp;section=header&amp;text=Shafayat%20Hossain&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Problem%20Solver&amp;descAlignY=58&amp;descSize=18" /&gt;
+&lt;/p&gt;
+
+&lt;p align="center"&gt;
+  &lt;!-- Social / Contact Badges --&gt;
+  &lt;a href="https://github.com/shafayat83" target="_blank"&gt;&lt;img alt="GitHub" src="https://img.shields.io/badge/GitHub-shafayat83-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/&gt;&lt;/a&gt;
+  &lt;a href="https://www.linkedin.com/in/[YOUR-LINKEDIN-USERNAME]" target="_blank"&gt;&lt;img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-[YourName]-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/&gt;&lt;/a&gt;
+  &lt;a href="mailto:[YOUR-EMAIL@DOMAIN.COM]"&gt;&lt;img alt="Email" src="https://img.shields.io/badge/Email-[YOUR-EMAIL]-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/&gt;&lt;/a&gt;
+  &lt;a href="[YOUR-PORTFOLIO-URL]" target="_blank"&gt;&lt;img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-[YOUR-DOMAIN]-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"/&gt;&lt;/a&gt;
+  &lt;a href="[YOUR-RESUME-PDF-LINK]" target="_blank"&gt;&lt;img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-10B981?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white"/&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align="center"&gt;
+  &lt;img src="https://komarev.com/ghpvc/?username=shafayat83&amp;label=Profile%20Views&amp;color=2563EB&amp;style=for-the-badge" alt="profile views"/&gt;
+&lt;/p&gt;
+
+---
+
+## 👋 Hi, I’m **Shafayat**  
+**[Your Role, e.g., Full-Stack Software Engineer / Backend Engineer / Frontend Engineer / Mobile Developer]** focused on building *scalable, reliable, and delightful* software products. I enjoy turning complex problems into clean, maintainable solutions—and shipping them with strong engineering discipline (testing, observability, performance, and security).
+
+- 🔭 Currently working on: **[Current Project Name] — [1-sentence description]**
+- 🌱 Learning: **[Technology you’re learning, e.g., Rust, Kubernetes, AWS advanced patterns, System Design]**
+- 🧠 Interests: **[e.g., Distributed Systems, FinTech, EdTech, AI/ML, Developer Tooling]**
+- 🤝 Open to: **[Full-time roles / internships / freelance / open-source collaborations]**
+- 🗣️ Languages: **[English, Bangla, etc.]**
+
+---
+
+## 🧰 Tech Stack &amp; Tools
+
+### 💻 Languages
+&lt;p&gt;
+  &lt;img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"/&gt;
+  &lt;img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"/&gt;
+  &lt;img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/&gt;
+  &lt;img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"/&gt;
+  &lt;img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white"/&gt;
+  &lt;img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"/&gt;
+&lt;/p&gt;
+
+### 🧱 Frontend
+&lt;p&gt;
+  &lt;img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB"/&gt;
+  &lt;img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white"/&gt;
+  &lt;img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white"/&gt;
+  &lt;img alt="Redux" src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&amp;logo=redux&amp;logoColor=white"/&gt;
+  &lt;img alt="Shadcn/UI" src="https://img.shields.io/badge/Shadcn%2FUI-111827?style=for-the-badge&amp;logo=radixui&amp;logoColor=white"/&gt;
+&lt;/p&gt;
+
+### 🔧 Backend &amp; APIs
+&lt;p&gt;
+  &lt;img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white"/&gt;
+  &lt;img alt="Express" src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white"/&gt;
+  &lt;img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&amp;logo=nestjs&amp;logoColor=white"/&gt;
+  &lt;img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white"/&gt;
+  &lt;img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&amp;logo=graphql&amp;logoColor=white"/&gt;
+  &lt;img alt="REST" src="https://img.shields.io/badge/REST-0A0A0A?style=for-the-badge&amp;logo=postman&amp;logoColor=white"/&gt;
+&lt;/p&gt;
+
+### 🗄️ Databases &amp; Messaging
+&lt;p&gt;
+  &lt;img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"/&gt;
+  &lt;img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"/&gt;
+  &lt;img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"/&gt;
+  &lt;img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white"/&gt;
+  &lt;img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=white"/&gt;
+  &lt;img alt="Kafka" src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white"/&gt;
+&lt;/p&gt;
+
+### ☁️ DevOps &amp; Cloud
+&lt;p&gt;
+  &lt;img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white"/&gt;
+  &lt;img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/&gt;
+  &lt;img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white"/&gt;
+  &lt;img alt="Terraform" src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&amp;logo=terraform&amp;logoColor=white"/&gt;
+  &lt;img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"/&gt;
+  &lt;img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&amp;logo=nginx&amp;logoColor=white"/&gt;
+&lt;/p&gt;
+
+### 🔍 Quality, Testing &amp; Monitoring
+&lt;p&gt;
+  &lt;img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&amp;logo=jest&amp;logoColor=white"/&gt;
+  &lt;img alt="Playwright" src="https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&amp;logo=playwright&amp;logoColor=white"/&gt;
+  &lt;img alt="Cypress" src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&amp;logo=cypress&amp;logoColor=white"/&gt;
+  &lt;img alt="Pytest" src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white"/&gt;
+  &lt;img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white"/&gt;
+  &lt;img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&amp;logo=prometheus&amp;logoColor=white"/&gt;
+  &lt;img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&amp;logo=grafana&amp;logoColor=white"/&gt;
+&lt;/p&gt;
+
+---
+
+## 🚀 Featured Projects
+&gt; Replace these with *your best, most representative repos*. Aim for 3–6 projects with strong READMEs, screenshots, and live demos.
+
+| Project | Description | Tech | Links |
+|---|---|---|---|
+| **[Project Name 1]** | [2–3 lines: problem solved + impact, e.g., reduced API latency by 40%, handled 10k RPM, improved conversion by X%] | `[React, Node.js, PostgreSQL, Redis, AWS]` | [🌐 Live](https://[your-demo-url]) • [💻 Repo](https://github.com/shafayat83/[repo-name]) • [🧪 Tests](https://github.com/shafayat83/[repo-name]/actions) |
+| **[Project Name 2]** | [What it does + your role + notable engineering decisions: caching, queueing, auth, CI/CD, etc.] | `[Next.js, TypeScript, NestJS, Prisma, Docker]` | [🌐 Live](https://[your-demo-url]) • [💻 Repo](https://github.com/shafayat83/[repo-name]) |
+| **[Project Name 3]** | [Describe domain + features + scale or complexity, e.g., real-time features via WebSockets, background jobs, role-based access] | `[Python, FastAPI, PostgreSQL, Celery, S3]` | [🌐 Live](https://[your-demo-url]) • [💻 Repo](https://github.com/shafayat83/[repo-name]) |
+| **[Project Name 4]** | [Brief description + what you learned or improved] | `[Go, gRPC, Kafka, Kubernetes]` | [💻 Repo](https://github.com/shafayat83/[repo-name]) |
+
+💡 **Tip:** For each repo pinned on your profile, add: a clean README, a screenshot/GIF in the repo, a link to a deployed demo, and CI badges.
+
+---
+
+## 📊 GitHub Analytics (Auto-updating)
+
+&lt;p align="center"&gt;
+  &lt;img height="165" src="https://github-readme-stats.vercel.app/api?username=shafayat83&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" /&gt;
+  &lt;img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shafayat83&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=8" /&gt;
+&lt;/p&gt;
+
+&lt;p align="center"&gt;
+  &lt;img src="https://github-readme-streak-stats.herokuapp.com?user=shafayat83&amp;theme=github-dark-blue&amp;hide_border=true" /&gt;
+&lt;/p&gt;
+
+&lt;p align="center"&gt;
+  &lt;!-- Activity graph (updates daily) --&gt;
+  &lt;img src="https://github-readme-activity-graph.vercel.app/graph?username=shafayat83&amp;theme=react-dark&amp;hide_border=true&amp;area=true" /&gt;
+&lt;/p&gt;
+
+---
+
+## 🧭 Contribution Guidelines &amp; Work Style
+- ✅ **Engineering:** Write testable code, prefer PRs &lt; 400 LOC when possible, document architectural decisions (ADRs).
+- 🔐 **Security-first:** validate inputs, least privilege IAM, rotate secrets, dependency scanning in CI.
+- 📦 **Delivery:** small incremental releases, feature flags for risky changes, strong observability (logs + metrics + traces).
+- 🤝 **Collaboration:** clear requirements, async-friendly updates, respectful code reviews focused on correctness and maintainability.
+
+---
+
+## 🏆 Achievements &amp; Highlights (Optional but powerful)
+- 🥇 **[Award/Hackathon/Competition]** — [What you built + result, e.g., “Top 5 finalist, 200+ participants”] ([link])
+- 📝 **Publication/Blog:** “[Article Title]” on [Platform] — [1-line takeaway] ([link])
+- 🎙️ **Talk/Workshop:** “[Talk Title]” at [Event] — [topic] ([slides/video link])
+- 📜 **Certifications:** [AWS Certified X], [Kubernetes CKA/CKAD], [Google Cloud X] ([verify link])
+
+*(Add/remove items as applicable.)*
+
+---
+
+## 📫 Let’s Connect
+If you’re hiring, want to collaborate on an open-source project, or just want to chat tech, reach out:
+- 💼 LinkedIn: **[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME]**
+- 📧 Email: **[YOUR-EMAIL@DOMAIN.COM]**
+- 🌐 Portfolio: **[YOUR-PORTFOLIO-URL]**
+- 🧾 Resume: **[YOUR-RESUME-PDF-LINK]**
+
+---
+
+&lt;p align="center"&gt;
+  &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2563EB,100:0F172A&amp;height=120&amp;section=footer"/&gt;
+&lt;/p&gt;
